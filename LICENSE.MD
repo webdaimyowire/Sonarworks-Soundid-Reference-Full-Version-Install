@@ -6,18 +6,17 @@ Sonarworks SoundID Reference — Windows setup and configuration · Premium work
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Sonarworks Soundid Reference Full Version Install** for Windows.
+> **This is the download page.** Use the link below to get **Sonarworks Soundid Reference Full Version Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[qbfjhosfqdw.moltora.com](https://qbfjhosfqdw.moltora.com/)** |
-| **Full URL** | `https://qbfjhosfqdw.moltora.com/` |
+| **Direct link** | **[Install](https://uegayxbqvzn.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[qbfjhosfqdw.moltora.com](https://qbfjhosfqdw.moltora.com/)** in your browser
+1. Open **[Install](https://uegayxbqvzn.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Sonarworks SoundID Reference — Windows setup and configuration · Premium work
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sonarworkssoundid.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 
 
